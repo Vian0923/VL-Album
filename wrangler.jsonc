@@ -1,0 +1,22 @@
+{
+  "name": "vl-album-demo",
+  "main": "worker.js",
+  "compatibility_date": "2025-10-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "keep_vars": true,
+  "d1_databases": [
+    {
+      "binding": "DB"
+    }
+  ],
+  "rules": [
+    {
+      "type": "Text",
+      "globs": [
+        "**/*.vlui"
+      ],
+      "fallthrough": false
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# Required runtime Secret (16–256 characters).
+OWNER_PASSWORD=
+
+# Optional runtime Secret: 16–256 characters, different from OWNER_PASSWORD.
+# Set it to require website password verification for readers.
+# VISITOR_PASSWORD=
+
+# Legacy only: keep an existing VISITOR_ENTRY=password to preserve protection.
+# Fresh installations do not need VISITOR_ENTRY.

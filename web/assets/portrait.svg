@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 84">
+  <title>Botanical portraits</title>
+  <g stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3">
+    <g transform="rotate(8 90 40)" stroke="#6f644e">
+      <path d="M70 11h44v54H70Z" fill="#d4bd89"/>
+      <path d="M74 15h36v45H74Z" fill="#f3e9cd"/>
+      <path d="M77 19h30v34H77Z" fill="#e4e8d8" stroke="#9d9278"/>
+      <path d="M83 48q10-11 16-25M87 42q-8-1-6-10 7 1 10 7m3-7q5-9 10-7-2 8-10 7Z" fill="#849678" stroke="#637257"/>
+      <path d="M84 56h15" stroke="#ad9464"/>
+    </g>
+    <g transform="rotate(-12 55 46)" stroke="#596767">
+      <path d="M34 22h43v50H34Z" fill="#a8b7ad"/>
+      <path d="M39 26h33v41H39Z" fill="#f6e8c9"/>
+      <path d="M42 29h27v31H42Z" fill="#e2e5d7" stroke="#9a947d"/>
+      <path d="M51 55q2-14 12-21m-9 15q-9 0-8-11 7 2 8 11m2-5q2-10 8-8-1 9-8 8" fill="#79927e" stroke="#5e735f"/>
+      <path d="M51 64h9" stroke="#9d8a60"/>
+    </g>
+    <path d="M27 30v6m-3-3h6m92 12v6m-3-3h6" fill="none" stroke="#a48e60"/>
+  </g>
+</svg>
